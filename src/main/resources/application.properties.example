@@ -1,0 +1,7 @@
+spring.application.name=comsumer
+
+spring.cloud.aws.region.static=us-east-1
+spring.cloud.aws.credentials.access-key=${AWS_ACCESS_KEY_ID}
+spring.cloud.aws.credentials.secret-key=${AWS_SECRET_ACCESS_KEY}
+
+aws.sqs.dlq=pedidos-efetuados-processamento-dlq.fifo
